@@ -1,0 +1,32 @@
+version: 0.1
+runson: win
+
+runtime:
+  language: java
+  version: "11"
+
+autosplit: true
+concurrency: 1
+
+env:
+  TOKEN: ${TOKEN}
+
+pre:
+  - mvn dependency:resolve
+
+testDiscovery:
+  type: raw
+  mode: dynamic
+  command: grep 'test name' xml/testng_win.xml | sed -n 's/.*name="\([^"]*\)".*/\1/p'
+
+
+testRunnerCommand: mvn test -Dplatname=win -DselectedTests=$test
+
+retryOnFailure: true
+maxRetries: 1
+
+jobLabel:
+  - selenium-testng
+  - win
+  - v1
+  - autosplit

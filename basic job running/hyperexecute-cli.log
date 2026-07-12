@@ -1,0 +1,150 @@
+{"level":"debug","time":"2026-07-12T00:40:19.335+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-07-12T00:40:19.339+0530","caller":"cmd/bin.go:146","msg":"Current binary version: 0.2.348, Environment: prod"}
+{"level":"debug","time":"2026-07-12T00:40:20.155+0530","caller":"cmd/bin.go:155","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.348} "}
+{"level":"info","time":"2026-07-12T00:40:20.155+0530","caller":"cmd/bin.go:203","msg":"Generating TraceID for tracking request: 01KX99CVMHVZ97Y44FR3GZ8K8A \n"}
+{"level":"debug","time":"2026-07-12T00:40:23.016+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-07-12T00:40:23.035+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-07-12T00:40:23.035+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: yaml/linux/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"error","time":"2026-07-12T00:40:23.036+0530","caller":"core/lifecycle.go:131","msg":"2026-07-12T00:40:18+05:30    error    \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location yaml/linux/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T00:40:23.036+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-07-12T00:40:23.036+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-07-12T00:40:23.036+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-07-12T00:40:23.036+0530","caller":"cmd/bin.go:362","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-07-12T00:40:23.036+0530","caller":"cmd/bin.go:401","msg":"Exiting application due to error \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location yaml/linux/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:50:22.083+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-07-12T11:50:22.097+0530","caller":"cmd/bin.go:146","msg":"Current binary version: 0.2.348, Environment: prod"}
+{"level":"debug","time":"2026-07-12T11:50:23.005+0530","caller":"cmd/bin.go:155","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.348} "}
+{"level":"info","time":"2026-07-12T11:50:23.006+0530","caller":"cmd/bin.go:203","msg":"Generating TraceID for tracking request: 01KXAFQR1JJ3Y1B0V6T169XM06 \n"}
+{"level":"debug","time":"2026-07-12T11:50:25.766+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-07-12T11:50:25.768+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-07-12T11:50:25.768+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: yaml/linux/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"error","time":"2026-07-12T11:50:25.768+0530","caller":"core/lifecycle.go:131","msg":"2026-07-12T11:50:20+05:30    error    \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location yaml/linux/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:50:25.768+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-07-12T11:50:25.769+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-07-12T11:50:25.769+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-07-12T11:50:25.769+0530","caller":"cmd/bin.go:362","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-07-12T11:50:25.769+0530","caller":"cmd/bin.go:401","msg":"Exiting application due to error \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location yaml/linux/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:51:03.863+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-07-12T11:51:03.864+0530","caller":"cmd/bin.go:146","msg":"Current binary version: 0.2.348, Environment: prod"}
+{"level":"debug","time":"2026-07-12T11:51:04.782+0530","caller":"cmd/bin.go:155","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.348} "}
+{"level":"info","time":"2026-07-12T11:51:04.782+0530","caller":"cmd/bin.go:203","msg":"Generating TraceID for tracking request: 01KXAFS120DHRQK3RXNPN0M86Z \n"}
+{"level":"debug","time":"2026-07-12T11:51:06.833+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-07-12T11:51:06.834+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-07-12T11:51:06.834+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: yaml/win/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"error","time":"2026-07-12T11:51:06.835+0530","caller":"core/lifecycle.go:131","msg":"2026-07-12T11:51:02+05:30    error    \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location yaml/win/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:51:06.835+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-07-12T11:51:06.835+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-07-12T11:51:06.835+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-07-12T11:51:06.835+0530","caller":"cmd/bin.go:362","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-07-12T11:51:06.836+0530","caller":"cmd/bin.go:401","msg":"Exiting application due to error \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location yaml/win/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:07.554+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-07-12T11:52:07.557+0530","caller":"cmd/bin.go:146","msg":"Current binary version: 0.2.348, Environment: prod"}
+{"level":"debug","time":"2026-07-12T11:52:08.473+0530","caller":"cmd/bin.go:155","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.348} "}
+{"level":"info","time":"2026-07-12T11:52:08.473+0530","caller":"cmd/bin.go:203","msg":"Generating TraceID for tracking request: 01KXAFTZ8B9AKYTH33HZGHNXET \n"}
+{"level":"debug","time":"2026-07-12T11:52:11.173+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-07-12T11:52:11.174+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-07-12T11:52:11.174+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: yaml/win/v1/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:11.174+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : yaml/win/v1/testng_hyperexecute_autosplit_sample.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:12.985+0530","caller":"yamlconfigmanager/setup.go:2172","msg":"Autodetecting test type in files of path : C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample"}
+{"level":"debug","time":"2026-07-12T11:52:13.039+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:992","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:793","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:853","msg":"Runson:    \u001b[36mwin\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:861","msg":"Concurrency:    \u001b[36m4\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:925","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:957","msg":"Cache Directories:"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:959","msg":"    \u001b[36m.m2\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:52:13.040+0530","caller":"models/HypertestYamlConfig.go:1005","msg":""}
+{"level":"debug","time":"2026-07-12T11:52:13.040+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:13.040+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"info","time":"2026-07-12T11:52:20.354+0530","caller":"core/lifecycle.go:312","msg":"\u001b[102m\u001b[1m\u001b[30mYou've consumed 0.00 % of your limit. Free trial mins left - 300.00\u001b[0m\u001b[22m\u001b[0m"}
+{"level":"debug","time":"2026-07-12T11:52:20.354+0530","caller":"core/lifecycle.go:393","msg":"Job ID: 9c47622b-d842-411f-b47e-10e607bc331e"}
+{"level":"debug","time":"2026-07-12T11:52:20.354+0530","caller":"core/lifecycle.go:396","msg":"User - sawanparuthipqr, triggered job with ID 9c47622b-d842-411f-b47e-10e607bc331e from CLI"}
+{"level":"debug","time":"2026-07-12T11:52:20.354+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-07-12T11:52:20.354+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-07-12T11:52:20.358+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-07-12T11:52:20.359+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample"}
+{"level":"debug","time":"2026-07-12T11:52:21.330+0530","caller":"core/lifecycle.go:550","msg":"Zip file size: 199.16 kB"}
+{"level":"debug","time":"2026-07-12T11:52:21.330+0530","caller":"core/lifecycle.go:560","msg":"Archive location: C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\hyperexecute-code-9c47622b-d842-411f-b47e-10e607bc331e.zip\n"}
+{"level":"debug","time":"2026-07-12T11:52:21.332+0530","caller":"receptionmanager/setup.go:451","msg":"only one runtime entry detected, mapping it to older yaml format"}
+{"level":"debug","time":"2026-07-12T11:52:21.334+0530","caller":"receptionmanager/setup.go:470","msg":"number of entries in partialreports: 1, switching to new yaml format"}
+{"level":"debug","time":"2026-07-12T11:52:21.334+0530","caller":"receptionmanager/setup.go:221","msg":"policy enforce: feature flag off, skipping enforcement"}
+{"level":"debug","time":"2026-07-12T11:52:21.334+0530","caller":"receptionmanager/setup.go:355","msg":"Uploading yaml : C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:21.365+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.00 kB, source path C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:21.366+0530","caller":"utils/azcopy.go:133","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2026-07-12T11:52:21.429+0530","caller":"storage/azure.go:60","msg":"Payload size: 4.54 kB, source path C:\\Users\\12514\\AppData\\Local\\Temp\\git.diff"}
+{"level":"debug","time":"2026-07-12T11:52:21.432+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-07-12T11:52:21.783+0530","caller":"utils/azcopy.go:90","msg":"Downloading dependency to upload files"}
+{"level":"info","time":"2026-07-12T11:52:32.081+0530","caller":"utils/azcopy.go:108","msg":"\u001b[91m\u001b[32m✔\u001b[0m Dependency binary downloaded successfully\u001b[0m"}
+{"level":"debug","time":"2026-07-12T11:52:32.081+0530","caller":"utils/azcopy.go:184","msg":"returning from fallback"}
+{"level":"debug","time":"2026-07-12T11:52:35.725+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0181\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-07-12T11:52:35.725+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\12514\\AppData\\Local\\Temp\\git.diff upload completed in 14.3259589s"}
+{"level":"debug","time":"2026-07-12T11:52:35.739+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.016\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-07-12T11:52:35.739+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\.updatedhyperexecute.yaml upload completed in 14.4043182s"}
+{"level":"debug","time":"2026-07-12T11:52:35.739+0530","caller":"storage/azure.go:60","msg":"Payload size: 199.16 kB, source path C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\hyperexecute-code-9c47622b-d842-411f-b47e-10e607bc331e.zip"}
+{"level":"debug","time":"2026-07-12T11:52:40.585+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.7964\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                              \nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-07-12T11:52:40.585+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\hyperexecute-code-9c47622b-d842-411f-b47e-10e607bc331e.zip upload completed in 4.8462331s"}
+{"level":"debug","time":"2026-07-12T11:52:40.586+0530","caller":"core/lifecycle.go:601","msg":"Successfully deleted code archive: C:\\Users\\12514\\Desktop\\New folder\\testng-selenium-hyperexecute-sample\\hyperexecute-code-9c47622b-d842-411f-b47e-10e607bc331e.zip\n"}
+{"level":"debug","time":"2026-07-12T11:52:40.627+0530","caller":"storage/azure.go:60","msg":"Payload size: 570 B, source path yaml\\win\\v1\\mask-9c47622b-d842-411f-b47e-10e607bc331e.yaml"}
+{"level":"debug","time":"2026-07-12T11:52:43.490+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0023\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-07-12T11:52:43.498+0530","caller":"storage/azure.go:123","msg":"File: yaml\\win\\v1\\mask-9c47622b-d842-411f-b47e-10e607bc331e.yaml upload completed in 2.8910666s"}
+{"level":"debug","time":"2026-07-12T11:52:46.057+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3221390-1783837365246126444WCQ"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3221390-1783837365246126444WCQ"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3221390-1783837365252069849KOH"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3221390-1783837365252069849KOH"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3221390-1783837365257419518MYO"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3221390-1783837365257419518MYO"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-3221390-1783837365262556544PDB"}
+{"level":"debug","time":"2026-07-12T11:52:46.058+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-3221390-1783837365262556544PDB"}
+{"level":"info","time":"2026-07-12T11:52:48.007+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [2]  \u001b[2mcache-download (1s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:52:48.076+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [1]  \u001b[2mcache-download (1s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:52:48.583+0530","caller":"jobmanager/sse_setup.go:84","msg":"\nJob \u001b[1m\u001b[4m9c47622b-d842-411f-b47e-10e607bc331e\u001b[24m\u001b[22m has started \u001b[97mRUNNING\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:52:48.584+0530","caller":"jobmanager/manager.go:145","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=9c47622b-d842-411f-b47e-10e607bc331e\u001b[0m\u001b[24m\n"}
+{"level":"info","time":"2026-07-12T11:52:49.740+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [1]  \u001b[2msetup-runtime (2s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:52:49.751+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [2]  \u001b[2msetup-runtime (2s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:53:16.767+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [2]  \u001b[2mpre (27s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:53:16.989+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [2]  \u001b[2mdiscovery (1s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:53:22.407+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [1]  \u001b[2mpre (33s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:53:22.598+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [1]  \u001b[2mdiscovery (1s)\u001b[22m\n"}
+{"level":"debug","time":"2026-07-12T11:54:01.214+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 9c47622b-d842-411f-b47e-10e607bc331e. Fetching from APIs"}
+{"level":"info","time":"2026-07-12T11:54:14.134+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [2]  \u001b[2m\"Test_2\" (48s)\u001b[22m\n"}
+{"level":"debug","time":"2026-07-12T11:54:44.125+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 9c47622b-d842-411f-b47e-10e607bc331e. Fetching from APIs"}
+{"level":"info","time":"2026-07-12T11:54:51.312+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [3]  \u001b[2mcache-download (2s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:54:53.372+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [3]  \u001b[2msetup-runtime (3s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:54:58.574+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [3]  \u001b[2mpre (6s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:54:58.898+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [3]  \u001b[2mdiscovery (0s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:55:01.129+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [1]  \u001b[2m\"Test_1\" (1m30s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:55:35.622+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [4]  \u001b[2mcache-download (2s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:55:39.219+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [4]  \u001b[2msetup-runtime (4s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:55:44.651+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [4]  \u001b[2mpre (6s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:55:45.061+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [4]  \u001b[2mdiscovery (0s)\u001b[22m\n"}
+{"level":"info","time":"2026-07-12T11:56:04.211+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [3]  \u001b[2m\"Test_3\" (58s)\u001b[22m\n"}
+{"level":"debug","time":"2026-07-12T11:56:34.206+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 9c47622b-d842-411f-b47e-10e607bc331e. Fetching from APIs"}
+{"level":"info","time":"2026-07-12T11:56:51.111+0530","caller":"terminal/terminal.go:187","msg":"\u001b[32m✔\u001b[0m [4]  \u001b[2m\"Test_4\" (57s)\u001b[22m\n"}
+{"level":"debug","time":"2026-07-12T11:57:21.107+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 9c47622b-d842-411f-b47e-10e607bc331e. Fetching from APIs"}
+{"level":"debug","time":"2026-07-12T11:57:26.428+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-07-12T11:57:27.277+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n\u001b[102m\u001b[1m\u001b[30m COMPLETED \u001b[0m\u001b[22m\u001b[0m\n"}
+{"level":"info","time":"2026-07-12T11:57:27.278+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mTest Execution Time\u001b[22m:                  \u001b[92m2m20s\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:57:27.278+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mJob Duration Time\u001b[22m:                    4m37s"}
+{"level":"info","time":"2026-07-12T11:57:27.278+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mTotal Tasks\u001b[22m:                          4"}
+{"level":"info","time":"2026-07-12T11:57:27.278+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mCumulative Time Consumed\u001b[22m:             8m24s"}
+{"level":"info","time":"2026-07-12T11:57:27.278+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mTotal Stages\u001b[22m:                         12"}
+{"level":"info","time":"2026-07-12T11:57:27.278+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass discovery stage percentage\u001b[22m:      100.00%"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed discovery stage percentage\u001b[22m:    0.00%"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass pre stage percentage\u001b[22m:            \u001b[92m100.00%\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed pre stage percentage\u001b[22m:          0.00%"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass test stage percentage\u001b[22m:           \u001b[92m100.00%\u001b[0m"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed test stage percentage\u001b[22m:         0.00%"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass post stage percentage\u001b[22m:           0.00%"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed post stage percentage\u001b[22m:         0.00%"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed Tasks\u001b[22m:                         0"}
+{"level":"info","time":"2026-07-12T11:57:27.279+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-07-12T11:57:27.283+0530","caller":"core/lifecycle.go:817","msg":"Context canceled"}
+{"level":"info","time":"2026-07-12T11:57:27.283+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-07-12T11:57:27.283+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-07-12T11:57:27.283+0530","caller":"core/lifecycle.go:820","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2026-07-12T11:57:27.285+0530","caller":"jobmanager/manager.go:145","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=9c47622b-d842-411f-b47e-10e607bc331e\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2026-07-12T11:57:27.286+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-07-12T11:57:27.287+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-07-12T11:57:27.287+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-07-12T11:57:27.287+0530","caller":"cmd/bin.go:362","msg":"main: all goroutines have finished."}
